@@ -83,18 +83,13 @@ const rasel = {
 </p>
 
 <p align="center">
-  <img src="https://wakatime.com/share/@mdraselmiah95/703a1cd0-5819-4d28-ad42-9e9cb4aba00c.svg" width="49%" alt="Coding activity, last 30 days" />
-  <img src="https://wakatime.com/share/@mdraselmiah95/c6e880e7-dd14-40a9-9f0e-0872a46adc12.svg" width="49%" alt="Languages, last 30 days" />
+  <img src="https://wakatime.com/share/@mdraselmiah95/b2259df5-11d7-43fd-80e6-a8374694427c.svg" width="60%" alt="Coding activity, last 7 days" />
 </p>
 
 ## 📊 GitHub activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=mdraselmiah95&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mdraselmiah95&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
 </p>
 
 ## 🤝 Let us connect
