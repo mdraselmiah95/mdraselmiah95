@@ -21,6 +21,16 @@ I am a full-stack software engineer from Dhaka, Bangladesh, with 4 years of expe
 - 🤖 I use AI-assisted workflows (Claude, Cursor) for investigation, debugging and code review
 - 🌍 Open to remote, product-focused teams
 
+```ts
+const rasel = {
+  role: "Full-Stack Software Engineer",
+  company: "Klassy Missy",
+  location: "Dhaka, Bangladesh",
+  stack: ["TypeScript", "React", "Next.js", "NestJS", "Prisma", "PostgreSQL"],
+  mindset: "Understand the customer, then build",
+};
+```
+
 ## 🧭 What I do
 
 | Area | What it means |
@@ -65,10 +75,26 @@ I am a full-stack software engineer from Dhaka, Bangladesh, with 4 years of expe
 - Complete Web Development, Programming Hero
 - Getting Started with Cisco Packet Tracer, Cisco Networking Academy
 
+## ⏱️ Coding time (WakaTime)
+
+<p align="center">
+  <a href="https://wakatime.com/@ccd3c16d-824e-4dba-9e7f-727083bd46a6"><img src="https://wakatime.com/badge/user/ccd3c16d-824e-4dba-9e7f-727083bd46a6.svg?style=for-the-badge" alt="Total coding time" /></a>
+  <img src="https://komarev.com/ghpvc/?username=mdraselmiah95&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+</p>
+
+<p align="center">
+  <img src="https://wakatime.com/share/@mdraselmiah95/703a1cd0-5819-4d28-ad42-9e9cb4aba00c.svg" width="49%" alt="Coding activity, last 30 days" />
+  <img src="https://wakatime.com/share/@mdraselmiah95/c6e880e7-dd14-40a9-9f0e-0872a46adc12.svg" width="49%" alt="Languages, last 30 days" />
+</p>
+
 ## 📊 GitHub activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=mdraselmiah95&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mdraselmiah95&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
 </p>
 
 ## 🤝 Let us connect
